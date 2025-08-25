@@ -1,0 +1,16 @@
+# Ignorar ambiente virtual Python
+venv/
+__pycache__/
+*.pyc
+
+# Ignorar arquivos temporários
+*.log
+*.tmp
+
+# Ignorar configurações locais do PyCharm
+.idea/
+*.iml
+
+# Ignorar sistema operacional
+.DS_Store
+Thumbs.db

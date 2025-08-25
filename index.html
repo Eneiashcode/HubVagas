@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hub de Vagas Financeiras</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>🌟 Hub de Vagas Financeiras</header>
+
+  <div class="container">
+    <!-- Barra de Busca -->
+    <div class="search-bar">
+      <input id="search" type="text" placeholder="🔍 Buscar vaga, empresa ou palavra-chave...">
+      <select id="filterArea">
+        <option value="">Área</option>
+        <option>Backoffice</option>
+        <option>Risco</option>
+        <option>Compliance</option>
+        <option>Tecnologia</option>
+      </select>
+      <select id="filterCidade">
+        <option value="">Cidade</option>
+        <option>São Paulo</option>
+        <option>Rio de Janeiro</option>
+        <option>Curitiba</option>
+      </select>
+    </div>
+
+    <!-- Lista de Vagas -->
+    <div id="jobs"></div>
+  </div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

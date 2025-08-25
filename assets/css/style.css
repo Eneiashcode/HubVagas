@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #0077b6, #00b4d8);
+  color: #fff;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.search-bar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.search-bar input, .search-bar select {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  flex: 1;
+  font-size: 1rem;
+}
+
+.job-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.job-card:hover {
+  transform: scale(1.01);
+}
+
+.job-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #0077b6;
+}
+
+.job-info {
+  margin: 0.4rem 0;
+  font-size: 0.95rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.btn {
+  background: #00b4d8;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #0077b6;
+}
+
+.likes {
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.likes span {
+  font-weight: bold;
+  color: #0077b6;
+}
+
+/* Barra de Match */
+.match-container {
+  margin-top: 1rem;
+}
+
+.match-label {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: #555;
+}
+
+.match-bar {
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 12px;
+}
+
+.match-progress {
+  height: 100%;
+}
+
+.match-70 { width: 70%; background: #ffb703; }
+.match-90 { width: 90%; background: #06d6a0; }
+
+/* Selo de Vaga Confirmada */
+.endorsement {
+  background: #e6f9f0;
+  border-left: 4px solid #06d6a0;
+  padding: 0.5rem 1rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.endorsement strong {
+  color: #06d6a0;
+}
+
+.endorser-list {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
